@@ -50,7 +50,7 @@ Shrouded Fable | 55 | green | was 65 | pos Scarlet & Violet: Shrouded Fable - Bo
 Temporal Forces | 90 | was 95 | pos Scarlet & Violet: Temporal Forces - Booster Bundle
 SV3.5 - 151 | 175 | green | pos Scarlet & Violet 151 - Booster Bundle
 
-# Booster Boxes Live Test | spacing 1.8
+# Booster Boxes | spacing 1.8
 Pitch Black | 175 | was 180 | pos Mega Evolution: Pitch Black - Booster Box
 Chaos Rising | 175 | red | pos Mega Evolution: Chaos Rising - Booster Box
 Perfect Order | 180 | pos Mega Evolution: Perfect Order - Booster Box | page product_1hw9134seeak5tw1nzma92szjn
