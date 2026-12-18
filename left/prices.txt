@@ -1,0 +1,79 @@
+// HOW TO EDIT (one item per line):
+//   Item name | price
+//   Item name | price | red            colors: red, green, darkgreen, navy, blue (leave out for black)
+//   Item name | price | was 32         shows the old price crossed out + "SAVE $" (worked out for you)
+//   Item name | price | size 34        smaller text for a long name (normal is 38)
+// # Section title                      starts a new section
+// ---                                  starts the right-hand column of the section
+//   Item name | price | pos <POS product name>   shows the live shadowPOS price (the typed price is the backup)
+//                                      add #check to the page link to see every row next to its POS price
+// backup: Item name | price | pos <POS product name>   put under a section: never shown; Check prices suggests it when a row there is out of stock (ask Claude to swap)
+// background: <link to an image, GIF, MP4 or WebM>
+
+background: https://pomf2.lain.la/f/se4pifus.mp4
+
+# Elite Trainer Boxes
+30th Celebration | 125 | pos 30th Celebration - Elite Trainer Box
+Pitch Black | 65 | green | was 80 | pos Mega Evolution: Pitch Black - Elite Trainer Box
+Chaos Rising | 75 | pos Mega Evolution: Chaos Rising - Elite Trainer Box | page product_33pe8swt71am4rpnjzkwnwe255
+Perfect Order | 70 | green | was 75 | pos Mega Evolution: Perfect Order - Elite Trainer Box
+Ascended Heroes | 140 | pos Mega Evolution: Ascended Heroes - Elite Trainer Box
+---
+Destined Rivals | 120 | green | was 125 | pos Scarlet & Violet: Destined Rivals - Elite Trainer Box
+Prismatic Evolutions | 130 | size 36 | pos Scarlet & Violet: Prismatic Evolutions - Elite Trainer Box
+Obsidian Flames | 255 | green | pos Scarlet & Violet: Obsidian Flames - Elite Trainer Box
+25th Celebration | 300 | pos Celebrations - Elite Trainer Box
+Sword & Shield | 185 | green | pos Sword & Shield - Elite Trainer Box (Zacian)
+backup: Shining Fates | 150 | pos Shining Fates - Elite Trainer Box
+backup: Vivid Voltage | 145 | pos Sword & Shield: Vivid Voltage - Elite Trainer Box
+
+# Collection Boxes
+First Partner Series 3 | 25 | blue | size 35 | pos First Partner Illustration Collection (Series 3)
+First Partner Series 2 | 22 | was 25 | size 35 | pos First Partner Illustration Collection (Series 2)
+First Partner Series 1 | 55 | blue | pos First Partner Illustration Collection (Series 1)
+Prismatic Surprise | 55 | was 60 | pos Scarlet & Violet: Prismatic Evolutions - Surprise Box
+Prismatic Binder | 95 | blue | was 105 | pos Scarlet & Violet: Prismatic Evolutions - Binder Collection
+Prismatic Poster | 40 | was 45 | pos Scarlet & Violet: Prismatic Evolutions - Poster Collection
+---
+30th Poster Collection | 30 | size 36 | pos 30th Celebration - Poster Collection
+30th Mew Figure | 50 | blue | pos 30th Celebration - Figure Collection (Mew) | page product_6aaeb8qqsc9dsrrdv9wshdzxvm
+30th Mewtwo Figure | 55 | pos 30th Celebration - Figure Collection (Mewtwo) | page product_5kk4c0920e8vysxe9e363xqfxn
+30th Greninja ex Box | 45 | blue | was 50 | size 34 | pos 30th Celebration - Greninja ex Box
+Victini Illustration | 65 | pos Scarlet & Violet: Black Bolt - Unova Victini Illustration Collection
+backup: 30th Sylveon ex Box | 50 | pos 30th Celebration - Sylveon ex Box
+backup: Unova Poster Collection | 35 | pos Scarlet & Violet: Black Bolt - Unova Poster Collection
+
+# Premium Collection Boxes
+M Charizard ex Ultra Premium | 230 | pos Ultra Premium Collection (Mega Charizard X) | page product_2gg3981f1wawyv5wg9vtaz9nmr
+Prismatic Premium Figure | 200 | green | pos Scarlet & Violet: Prismatic Evolutions - Premium Figure Collection
+Ascended Heroes Focused Fighters | 175 | pos Mega Evolution: Ascended Heroes - Focused Fighters (Premium Collection)
+Black Bolt White Flare Unova Heavy Hitters | 110 | green | pos Scarlet & Violet: Black Bolt - Unova Heavy Hitters Premium Collection
+backup: Lugia & Latias Premium | 100 | pos Lugia ex & Latias ex Premium Collection
+backup: 30th Ditto Premium | 85 | pos 30th Celebration - Ditto Premium Collection
+
+# Booster Boxes | spacing 1.8 | right 523
+JP Outland Predator | 99.99 | red | pos Jurassic Park TCG Outland Predator Booster Box BS-01
+JP Raptor Strike | 100 | pos Raptor Strike Booster Box - Jurassic Park
+Gundam Newtype Rising | 340 | red | size 32 | pos Gundam Card Game: Newtype Rising [GD01] - Booster Box
+Gundam Dual Impact | 135 | pos Gundam Card Game: Dual Impact [GD02] - Booster Box
+MLP Discord | 50 | red | pos My Little Pony TCG: Discord Booster Box
+MLP Friendship Eternal | 40 | size 37 | pos My Little Pony: Friendship Eternal Fun Moments Series 4 Booster Box (Kayou)
+MLP Hearth's Warming Eve | 50 | red | size 32 | pos My Little Pony TCG: Hearth's Warming Eve Booster Box
+RB Origins | 190 | pos Origins - Booster Box
+RB Spiritforged | 155 | red | pos Spiritforged - Booster Box
+RB Vendetta | 105 | pos Vendetta - Booster Box
+RB Radiance | 95 | red | pos Radiance - Booster Display
+---
+Topps Chrome Disney | 145 | size 37 | pos 2026 Topps Chrome Disney Mega Box | page product_01m46hwfege04tt7bfqekannqc
+Azuki Gates Awakened | 120 | red | size 35 | pos Azuki TCG: Gates Awakened Booster Box
+Azuki Fractured Domains | 120 | size 32 | pos Azuki TCG: Fractured Domains Booster Box
+YGO Beyond the Brave | 85 | red | size 37 | pos Beyond the Brave Booster Box [1st Edition] - Beyond the Brave (BETB)
+YGO Chaos Origins | 90 | pos Chaos Origins Booster Box [1st Edition] - Chaos Origins (CORI)
+Holo Summer hologram | 48 | red | size 34 | pos Extra Booster: Summer hologram Booster Box - Extra Booster: Summer hologram (HEB01)
+Holo Diva Fever | 50 | pos hololive OFFICIAL CARD GAME Diva Fever Booster Box hBP07
+UA My Hero Academia | 85 | red | size 37 | pos Union Arena My Hero Academia Special Booster Box UE25BT
+UVS Fairy Tail All Fired Up | 90 | red | size 33 | pos UniVersus Fairy Tail: All Fired Up! Booster Display
+Digimon Ignition of X | 75 | pos Ignition of X Booster Box - Ignition of X (BT27)
+backup: UA Re:ZERO | 80 | pos Re:ZERO -Starting Life in Another World- - Booster Box - UE24BT: Re:ZERO -Starting Life in Another World- (UE24BT)
+backup: SWU Homeworlds | 100 | pos SWU HOMEWORLDS BOOSTER DISPLAY
+backup: Weiss Umamusume | 48 | pos Weiss Schwarz: Umamusume Pretty Derby - Beginning of a New Era Booster Display

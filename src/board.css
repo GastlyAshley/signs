@@ -1,0 +1,23 @@
+
+html.gatv-on,html.gatv-on body{overflow:hidden!important;background:#fff!important}
+:where(#gatv-root,#gatv-root *){box-sizing:border-box;margin:0;padding:0;border:0}
+#gatv-root{position:fixed;inset:0;z-index:2147483647;background:#fff;overflow:hidden}
+#gatv-root.gatv-idle,#gatv-root.gatv-idle *{cursor:none!important}
+#gatv-root .gatv-stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;background:#fff;overflow:hidden;transform-origin:0 0;font-family:'Poppins',sans-serif;font-weight:800;line-height:normal;color:#000}
+#gatv-root .gatv-abs{position:absolute;display:block;max-width:none}
+#gatv-root .gatv-layout{position:absolute;left:0;top:0;width:1080px;height:1920px;display:flex;flex-direction:column;justify-content:space-between;padding:15px 0 15px 10px}
+#gatv-root .gatv-sec{display:flex;flex-direction:column;padding:0 10px;width:100%;flex-shrink:0}
+#gatv-root .gatv-title{height:63px;white-space:nowrap}
+#gatv-root .gatv-title svg,#gatv-root .gatv-title img{display:block;overflow:visible}
+#gatv-root .gatv-title text{font-family:'GA Pokemon Solid',sans-serif;font-size:45px;fill:#ffcb05;stroke:#3463ad;stroke-width:9px;paint-order:stroke;stroke-linejoin:round}
+#gatv-root .gatv-table{display:flex;align-items:flex-start;width:100%}
+#gatv-root .gatv-col{flex:1 0 0;min-width:1px;padding:0 10px;display:flex;flex-direction:column;align-self:stretch}
+#gatv-root .gatv-div{width:0;align-self:stretch;border-left:1px solid #000;flex-shrink:0;margin:0 -.5px}
+#gatv-root .gatv-row{display:flex;align-items:center;justify-content:space-between;height:57px;width:100%;white-space:nowrap;flex-shrink:0;font-size:38px}
+#gatv-root .gatv-pb{display:flex;align-items:center;gap:8px}
+#gatv-root .gatv-was{display:flex;flex-direction:column;align-items:flex-end}
+#gatv-root .gatv-was s{font-size:24px;color:#6b6b6b;margin-bottom:-6px}
+#gatv-root .gatv-was i{font-style:normal;font-size:16px;color:#d62100}
+#gatv-root .c-red{color:#d52000}#gatv-root .c-green{color:#108800}#gatv-root .c-darkgreen{color:#0d6d00}#gatv-root .c-navy{color:#2a4f8a}#gatv-root .c-blue{color:#3463ad}
+#gatv-root .gatv-fs{position:fixed;right:16px;bottom:16px;z-index:2;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:rgba(20,10,40,.82);color:#fff;font:600 15px/1 system-ui,sans-serif;cursor:pointer;opacity:1;transition:opacity .4s}
+#gatv-root.gatv-idle .gatv-fs{opacity:0;pointer-events:none}

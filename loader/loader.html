@@ -1,0 +1,33 @@
+<!-- Gastly Ashley TV board loader. The board itself lives on GitHub: GastlyAshley/signs (right/ and left/ folders).
+     Add ?tv=left to the page link for the Left TV (Right TV is the default). Nothing here needs editing. -->
+<script>
+(function(){
+  var REPO='https://raw.githubusercontent.com/GastlyAshley/signs/main/';
+  var side=/[?&]tv=left/i.test(location.search)?'left':'right';
+  var KEY='gatv-host:'+side;
+  window.__gatvKey='host:'+side;
+  function get(f){var c=new AbortController(),t=setTimeout(function(){c.abort();},15000);
+    return fetch(REPO+side+'/'+f+'?t='+Date.now(),{cache:'no-store',signal:c.signal}).then(function(r){clearTimeout(t);if(!r.ok)throw 0;return r.text();});}
+  var ST='scr'+'ipt';
+  function esc(s){return s.split('</'+ST).join('<\\/'+ST);}
+  function good(b,p){return b&&p&&b.indexOf('id="gatv-'+'root"')>=0&&b.indexOf('<'+ST+'>')>=0&&/\|/.test(p);}
+  function save(b,p){try{localStorage.setItem(KEY,JSON.stringify({b:b,p:p,at:Date.now()}));}catch(e){}}
+  function saved(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}}
+  function both(){return Promise.all([get('board.html'),get('prices.txt')]).then(function(x){if(!good(x[0],x[1]))throw 0;save(x[0],x[1]);return x;});}
+  // The board asks for fresh copies through this (every 30 s); a failed or bad answer keeps the last good copy.
+  window.__gatvSource=function(){return both().then(function(x){return '<'+ST+' type="text/plain" id="gatv-prices">'+esc(x[1])+'</'+ST+'>'+x[0];},function(){return '';});};
+  function start(b,p){
+    var box=document.createElement('div');box.innerHTML=b;
+    var pr=document.createElement(ST);pr.type='text/plain';pr.id='gatv-prices';pr.textContent=p;document.body.appendChild(pr);
+    var code=[];[].slice.call(box.querySelectorAll(ST)).forEach(function(s){code.push(s.textContent);s.remove();});
+    while(box.firstChild)document.body.appendChild(box.firstChild);
+    code.forEach(function(t){var s=document.createElement(ST);s.textContent=t;document.body.appendChild(s);});
+  }
+  var gf=document.createElement('link');gf.rel='stylesheet';gf.href='https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=block';document.head.appendChild(gf);
+  // Newest copy from GitHub first; if GitHub is slow or down, use the last good copy saved in this browser.
+  var c=saved(),done=false;
+  function go(b,p){if(done)return;done=true;start(b,p);}
+  var wait=setTimeout(function(){if(c)go(c.b,c.p);},c?4000:0);
+  both().then(function(x){clearTimeout(wait);go(x[0],x[1]);},function(){clearTimeout(wait);if(c)go(c.b,c.p);});
+})();
+</script>

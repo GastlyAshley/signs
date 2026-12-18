@@ -1,0 +1,86 @@
+// HOW TO EDIT (one item per line):
+//   Item name | price
+//   Item name | price | red            colors: red, green, darkgreen, navy, blue (leave out for black)
+//   Item name | price | was 32         shows the old price crossed out + "SAVE $" (worked out for you)
+//   Item name | price | size 34        smaller text for a long name (normal is 38)
+// # Section title                      starts a new section
+// ---                                  starts the right-hand column of the section
+//   Item name | price | pos <POS product name>   shows the live shadowPOS price (the typed price is the backup)
+//                                      add #check to the page link to see every row next to its POS price
+// backup: Item name | price | pos <POS product name>   put under a section: never shown; Check prices suggests it when a row there is out of stock (ask Claude to swap)
+// background: <link to an image, GIF, MP4 or WebM>
+
+background: https://pomf2.lain.la/f/i4epjeik.mp4
+
+# Sleeved Packs | spacing 1.8
+Delta Reign | 7 | pos Mega Evolution: Delta Reign - Sleeved Booster Pack
+Pitch Black | 7 | red | pos Mega Evolution: Pitch Black - Sleeved Booster Pack
+Perfect Order | 8 | pos Mega Evolution: Perfect Order - Sleeved Booster Pack
+Destined Rivals | 11 | red | pos Scarlet & Violet: Destined Rivals - Sleeved Booster Pack
+Journey Together | 9 | pos Scarlet & Violet: Journey Together - Sleeved Booster Pack
+Surging Sparks | 12 | red | pos Scarlet & Violet: Surging Sparks - Sleeved Booster Pack
+---
+Astral Radiance | 14 | red | pos Sword & Shield: Astral Radiance - Sleeved Booster Pack
+Fusion Strike | 26 | pos Sword & Shield: Fusion Strike - Sleeved Booster Pack
+Chilling Reign | 20 | red | pos Sword & Shield: Chilling Reign - Sleeved Booster Pack
+Battle Styles | 13 | pos Sword & Shield: Battle Styles - Sleeved Booster Pack (Rapid Strike Urshifu V)
+Darkness Ablaze | 11 | red | pos Sword & Shield: Darkness Ablaze - Sleeved Booster Pack
+Sword & Shield | 19 | pos Sword & Shield - Sleeved Booster Pack
+backup: Phantasmal Flames | 12 | pos Mega Evolution: Phantasmal Flames - Sleeved Booster Pack
+backup: Stellar Crown | 12 | pos Scarlet & Violet: Stellar Crown - Sleeved Booster Pack
+
+# 3pk Blisters
+30th Tech | 32 | pos 30th Celebration - Tech Sticker Collection (Lucario)
+Ascended  Tech | 32 | red | pos Mega Evolution: Ascended Heroes - Tech Sticker Collection (Gastly)
+---
+Destined Rivals | 28 | red | was 32 | pos Scarlet & Violet: Destined Rivals - 3-Pack Blister (Zebstrika)
+Journey Together | 28 | pos Scarlet & Violet: Journey Together - 3-Pack Blister (Scrafty)
+backup: Charmander Tech | 32 | pos Mega Evolution: Ascended Heroes - Tech Sticker Collection (Charmander)
+backup: Prismatic Tech | 40 | pos Scarlet & Violet: Prismatic Evolutions - Tech Sticker Collection (Leafeon)
+
+# Booster Bundles
+30th Celebration | 65 | green | pos 30th Celebration - Booster Bundle | page product_38mbwbz5348b5rycne158gd0ct
+Pitch Black | 40 | pos Mega Evolution: Pitch Black - Booster Bundle
+Chaos Rising | 45 | green | pos Mega Evolution: Chaos Rising - Booster Bundle
+Ascended Heroes | 75 | pos Mega Evolution: Ascended Heroes - Booster Bundle
+Destined Rivals | 70 | green | pos Scarlet & Violet: Destined Rivals - Booster Bundle
+---
+Prismatic Evolutions | 80 | spacer | size 34 | pos Scarlet & Violet: Prismatic Evolutions - Booster Bundle
+Shrouded Fable | 55 | green | was 65 | pos Scarlet & Violet: Shrouded Fable - Booster Bundle
+Temporal Forces | 90 | was 95 | pos Scarlet & Violet: Temporal Forces - Booster Bundle
+SV3.5 - 151 | 175 | green | pos Scarlet & Violet 151 - Booster Bundle
+
+# Booster Boxes | spacing 1.8
+Pitch Black | 175 | was 180 | pos Mega Evolution: Pitch Black - Booster Box
+Chaos Rising | 175 | red | pos Mega Evolution: Chaos Rising - Booster Box
+Perfect Order | 180 | pos Mega Evolution: Perfect Order - Booster Box | page product_1hw9134seeak5tw1nzma92szjn
+---
+Mega Evolution | 305 | red | width 511 | pos Mega Evolution - Booster Box
+Destined Rivals | 390 | width 511 | pos Scarlet & Violet: Destined Rivals - Booster Box
+Surging Sparks | 310 | red | width 511 | pos Scarlet & Violet: Surging Sparks - Booster Box | page product_4xtj2n09bab89s16ze5f6qgefs
+
+# Tins | image tins
+Mega ex Ascended 4pk | 45 | darkgreen | size 33 | pos Mega Evolution: Ascended Heroes - Tin (Mega Emboar ex)
+30th Sylveon Tin 4pk | 40 | size 33 | pos 30th Celebration - Tin (Sylveon ex)
+30th Sylveon Tin 5pk | 50 | darkgreen | size 33 | width 511 | pos 30th Celebration - ex Tin (Sylveon ex)
+---
+Mega Heroes Mini Tin | 22 | was 25 | size 34 | pos Mega Evolution - Mega Heroes Mini Tin (Mega Venusaur)
+Ascended Mini Tin | 32 | darkgreen | was 34 | pos Mega Evolution: Ascended Heroes - Mini Tin (Zorua + Cramorant)
+30th Mini Tin | 22 | was 25 | pos 30th Celebration - Mini Tin (Pikachu — Day Time)
+backup: 30th Greninja Tin 4pk | 40 | size 33 | pos 30th Celebration - Tin (Greninja ex)
+backup: Unova Mini Tin | 34 | pos Scarlet & Violet: Black Bolt - Unova Mini Tin (Lilligant & Whimsicot)
+
+# Foreign Language Booster Boxes | spacing 1.8
+(J) Aura Seeker | 75 | pos Aura Seeker Booster Box
+(J) Storm Emeralda | 80 | navy | pos Storm Emeralda Booster Box
+(J) Abyss Eye | 70 | pos Abyss Eye Booster Box - M5: Abyss Eye (M5)
+(J) MEGA Dream | 85 | navy | pos Mega Dream ex Booster Box - M2a: High Class Pack: MEGA Dream ex (M2a)
+(J) MEGA Brave | 75 | pos Mega Brave Booster Box
+(J) MEGA Symphonia | 75 | navy | pos Mega Symphonia Booster Box
+---
+(C) Gem Vol. 2 | 75 | navy | pos Gem Vol. 2 Booster box
+(C) Gem Vol. 3 | 75 | pos Pokemon Chinese Gem Pack Vol. 3 Booster Box | page product_01m5x8gtprfvkss9vw3gaxz1g4
+(C) Gem Vol. 4 | 35 | navy | pos Gem Vol. 4 Booster Box
+(C) Gem Vol. 5 | 45 | pos Gem Vol 5 Booster Box
+(C) Gem Vol. 6 | 35 | navy | pos Gem Vol. 6 Booster Box
+(C) Gem Vol. 7 | 45 | pos Gem Vol. 7 Booster Box
